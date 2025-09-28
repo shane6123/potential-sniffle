@@ -4,6 +4,21 @@ Personal knowledge base for saving important things from ChatGPT chats.
 
 ---
 
+```mermaid
+graph TD
+  A[ChatGPT KB] --> B[Code Snippets]
+  B --> C[React: useEffect]
+  B --> D[Node: Express Security]
+  A --> E[Project Ideas]
+  A --> F[Career Roadmap]
+  A --> G[Resources]
+  A --> H[Notes]
+  A --> I[Cheatsheets]
+```
+
+---
+
+
 ## 📑 Table of Contents
 - [📚 ChatGPT Knowledge Base](#-chatgpt-knowledge-base)
   - [📑 Table of Contents](#-table-of-contents)
