@@ -15,7 +15,10 @@ echo "" >> $OUTPUT_FILE
 echo "## 📂 Project Structure" >> $OUTPUT_FILE
 echo "" >> $OUTPUT_FILE
 echo '```bash' >> $OUTPUT_FILE
-tree -I "node_modules|.git|*.sh|*.log|*.DS_Store|dist|build" >> $OUTPUT_FILE
+# tree -I "node_modules|.git|*.sh|*.log|*.DS_Store|dist|build" >> $OUTPUT_FILE
+# fallback:
+find . -type d | sed 's/[^-][^\/]*\//   |/g;s/|\([^ ]\)/|-- \1/' >> $OUTPUT_FILE
+
 echo '```' >> $OUTPUT_FILE
 echo "" >> $OUTPUT_FILE
 

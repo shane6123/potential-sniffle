@@ -5,6 +5,66 @@ This file aggregates all documentation and cheat sheets in one place.
 ## 📂 Project Structure
 
 ```bash
+.
+   |-- .git
+   |   |-- hooks
+   |   |-- info
+   |   |-- logs
+   |   |   |-- refs
+   |   |   |   |-- heads
+   |   |   |   |-- remotes
+   |   |   |   |   |-- origin
+   |   |-- objects
+   |   |   |-- 03
+   |   |   |-- 1e
+   |   |   |-- 29
+   |   |   |-- 2b
+   |   |   |-- 3b
+   |   |   |-- 44
+   |   |   |-- 45
+   |   |   |-- 51
+   |   |   |-- 56
+   |   |   |-- 57
+   |   |   |-- 62
+   |   |   |-- 68
+   |   |   |-- a1
+   |   |   |-- aa
+   |   |   |-- b0
+   |   |   |-- b8
+   |   |   |-- bc
+   |   |   |-- be
+   |   |   |-- c7
+   |   |   |-- ce
+   |   |   |-- cf
+   |   |   |-- d4
+   |   |   |-- d7
+   |   |   |-- dd
+   |   |   |-- e0
+   |   |   |-- e7
+   |   |   |-- eb
+   |   |   |-- info
+   |   |   |-- pack
+   |   |-- refs
+   |   |   |-- heads
+   |   |   |-- remotes
+   |   |   |   |-- origin
+   |   |   |-- tags
+   |-- career-roadmap
+   |-- cheatsheets
+   |-- code-snippets
+   |   |-- mongodb
+   |   |-- nextjs
+   |   |-- nodejs
+   |   |-- postgres
+   |   |-- python
+   |   |-- react
+   |   |-- typescript
+   |-- notes
+   |   |-- general
+   |   |-- interview-prep
+   |   |-- system-design
+   |-- project-ideas
+   |-- resources
 ```
 
 ## 📑 Table of Contents
